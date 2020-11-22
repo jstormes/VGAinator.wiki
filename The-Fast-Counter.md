@@ -18,3 +18,4 @@ Finally as a coder, after you find a a library that does what you need, you just
 
 Some final notes about speed, it is not enough to be "fast enough".  You counters, being the start of the logic, need to be much faster.  If you think about the entire circuit, it must respond in the 25.174 MHz time, not just he counters.  So the faster your timers reach a final state, the more time the rest of the circuit has to reach it's final state.  I found that by using very fast 74ACT counters (80 MHz) the I could get away with slower logic later in the circuit.
 
+![Fast Counters with oscillator on breadboard](https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/FastCount1.png?raw=true)
