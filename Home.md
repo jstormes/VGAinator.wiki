@@ -1,4 +1,6 @@
-# VGAinator - Experiments with TTL VGA circuitry, from a coders perspective
+# VGAinator
+
+Experiments with TTL VGA circuitry, from a coders perspective
 
 After watching Ben Eater's videos, specifically his video "[The world's worst video card?](https://www.youtube.com/watch?v=l7rce6IQDWs)".  I wanted to do my own experiments with TTL chips and VGA.  As a coder I found myself approaching it from a coders standpoint.  That is to say I created "versions" of my experiments, leaving each previous version on it's own breadboards and creating a new version based closely on the previous version.  Not unlike checking out code making a change, bumping the version and checking it back in. 
 
