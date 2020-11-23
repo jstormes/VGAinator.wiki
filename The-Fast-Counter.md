@@ -1,4 +1,4 @@
-The heart of the VGAinator, and many VGA circuits seems to be a fast counter.  
+The heart of the VGAinator, a fast counter.  
 
 Note I say a fast counter, with fast being a relative term.  
 
