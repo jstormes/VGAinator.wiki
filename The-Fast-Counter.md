@@ -2,7 +2,7 @@ The heart of the VGAinator, a fast counter.
 
 Note I say a fast counter, with fast being a relative term.  
 
-If you search the web for "VGA Computer Display Monitor Timing" you will find many sites that will give you a "pixel clock" for the various resolutions.   This clock is basically how fast your counters need to work for a given VGA resolution.  for the standard 640x480@60Hz the pixel clock need to be 25.174 MHz. So your counters need to be fast enough to count at the speed of the pixel clock.  
+If you search the web for "VGA Computer Display Monitor Timing" you will find many sites that will give you a "pixel clock" for the various resolutions.   This clock is basically how fast your counters need to work for a given VGA resolution.  For the standard 640x480@60Hz the pixel clock need to be 25.174 MHz. So your counters need to be fast enough to count at the speed of the pixel clock.  
 
 While speed is one factor synchronous vs. asynchronous also starts to become an issue.  In reading "TTL Cookbook" by Don Lancaster about asynchronous counters:
 
