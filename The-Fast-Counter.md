@@ -21,10 +21,8 @@ Some final notes about speed, it is not enough to be "fast enough".  You counter
 ***
 
 <p align="center">
-  <img src="https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/FastCount1.png?raw=true">
+  <img alt="Fast Counters with oscillator on breadboard" src="https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/FastCount1.png?raw=true">
 </p>
-
-![Fast Counters with oscillator on breadboard](https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/FastCount1.png?raw=true)
 
 ***
 
