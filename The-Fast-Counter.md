@@ -14,9 +14,9 @@ Later in describing synchronous counters:
 
 In my experiments, this was also observed, with the asynchronous producing odd glitches that made the VGA outputs unstable.  
 
-Finally as a coder, after you find a a library that does what you need, you just download it.  But with real TTL chips, you have to find some in stock and still made.  In addition, you need logic that is fast enough to support your application.  After, lots of research and lurking on Reddit's electronics subreddits.  I found the 74ACT161 and 74ACT163 still in stock at a few suppliers and fast enough to support my application. 
+Finally, as a coder, after you find a a library that does what you need, you just download it.  But with real TTL chips, you have to find real chips in stock.  In addition, you need logic that is fast enough to support your application.  After, lots of research and lurking on Reddit's electronics subreddits the 74ACT161 and 74ACT163 looked to be my ideal counters.  I found the 74ACT161 and 74ACT163 counters in stock at several online suppliers and  the documentation PDFs indicated they would fast enough to support the 25.175MHz clock. 
 
-Some final notes about speed, it is not enough to be "fast enough".  You counters, being the start of the logic, need to be much faster.  If you think about the entire circuit, it must respond in the 25.174 MHz (~39ns) time, not just he counters.  So the faster your timers reach a final state, the more time the rest of the circuit has to reach it's final state.  I found that by using very fast 74ACT counters (80 MHz) the I could get away with slower logic later in the circuit.
+Some final notes about speed, it is not enough to be "fast enough".  You counters, being the start of the logic, need to be much faster.  If you think about the entire circuit, it must respond in the 25.174 MHz (~39ns) time, not just he counters.  So the faster your timers reach a final state, the more time the rest of the circuit has to reach it's final state.  I found that by using very fast 74ACT counters (80 MHz rated), I could get away with slower logic later in the circuit.
 
 ![Fast Counters with oscillator on breadboard](https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/FastCount1.png?raw=true)
 
