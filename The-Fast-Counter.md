@@ -12,7 +12,7 @@ Later in describing synchronous counters:
 
 > "All properly enable stages change simultaneously, and glitches are not normally produced."
 
-In my experiments, this was also observed, with the asynchronous producing odd glitches that made the VGA outputs unstable.  
+In my experiments, this was also observed, if you slow down the signal, by reducing the frequency, you can use ripple counters.  More on this as we move along. 
 
 Finally, as a coder, after you find a a library that does what you need, you just download it.  But with real TTL chips, you have to find real chips in stock.  In addition, you need logic that is fast enough to support your application.  After, lots of research and lurking on Reddit's electronics subreddits the 74ACT161 and 74ACT163 looked to be my ideal counters.  I found the 74ACT161 and 74ACT163 counters in stock at several online suppliers and  the documentation PDFs indicated they would fast enough to support the 25.175MHz clock. 
 
