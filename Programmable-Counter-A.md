@@ -2,7 +2,7 @@ So with George Foot's design as inspiration I modified the "Fast Counter" and sp
 
 I then attached the output of the low speed counters to the address lines of a programmable ROM.  This would count though the ROMs addresses in order.  
 
-Next I latched the output of the ROM into a 74374 Octal Flip Clop (8bit register) using the inverse of the divided clock.  This gave the ROM 1/4th of the source clock (~6.3MHz or 158ns) to have a stable output.
+Next, I latched the output of the ROM into a 74374 Octal Flip Clop (8bit register) using the inverse of the divided clock.  This gave the ROM 1/4th of the source clock (~6.3MHz or 158ns) to have a stable output.
 
 George's design used the carry out of the high speed counter rather than the 1/8th clock.  While this technique would work for 1/16th timing, it would not work for 1/8th timing, so I had to add a inverter (7404) to the design.  
 
