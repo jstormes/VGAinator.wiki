@@ -1,4 +1,4 @@
-So with George Foot's design as an inspiration I modified the "Fast Counter" and split it into a high speed and low speed section.  I drove the low speed counters from the 3rd bit from high speed counters.  This had the effect of dividing the source clock by 8.  
+So with George Foot's design as inspiration I modified the "Fast Counter" and split it into a high speed and low speed section.  I drove the low speed counters from the 3rd bit from high speed counters.  This had the effect of dividing the source clock by 8.  
 
 I then attached the output of the low speed counters to the address lines of a programmable ROM.  This would count though the ROMs addresses in order.  
 
