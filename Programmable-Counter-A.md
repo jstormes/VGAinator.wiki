@@ -12,5 +12,5 @@ The key to this design is getting very exact signals out of our circuit.  So a H
 
 The first way was to put a 25.175MHz oscillator in the circuit and set the 12th character in the ROM to 0, causing the low speed counter to reset at the end of the 12th count.  With the logic analyzer set to it's maximum of 24MHz I monitored how long it took for the low speed timers to reset.  If the circuit did what I wanted, I should get my 3.813 usec time.
 
-![Timing](Pictures/Counters/ROM_test1_timing.png)
+![ROM Programming](https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/ROM_test1.png?raw=true)
 
