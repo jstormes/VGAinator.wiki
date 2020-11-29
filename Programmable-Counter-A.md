@@ -8,5 +8,5 @@ George's design used the carry out of the high speed counter rather than the 1/8
 
 The key to this design is getting very exact signals out of our circuit.  So a Horizontal sync should last 96ticks at 25.175MHz or 3.813 usec.  So to test that I could get this timing I tested in two ways.  
 
-The first way was to put a 25.175MHz oscillator in the circuit and set the 12th character in the ROM to 0, causing the low speed counter to reset at the end of the 12th count.
+The first way was to put a 25.175MHz oscillator in the circuit and set the 12th character in the ROM to 0, causing the low speed counter to reset at the end of the 12th count.  With the logic analyzer set to it's maximum of 24MHz I monitored how long it took for the low speed timers to reset.  If the circuit did what I wanted, I should get my 3.813 usec time.
 
