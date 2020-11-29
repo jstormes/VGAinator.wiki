@@ -1,0 +1,12 @@
+So with George Foot's design as an inspiration I modified the "Fast Counter" and split it into a high speed and low speed section.  I drove the low speed counters from the 3rd bit from high speed counters.  This had the effect of dividing the source clock by 8.  
+
+I then attached the output of the low speed counters to the address lines of a programmable ROM.  This would count though the ROMs addresses in order.  
+
+Next I latched the output of the ROM into a 74374 Octal Flip Clop (8bit register) using the inverse of the divided clock.  This gave the ROM 1/4th of the source clock (~6.3MHz or 158ns) to have a stable output.
+
+George's design used the carry out of the high speed counter rather than the 1/8th clock.  While this technique would work for 1/16th timing, it would not work for 1/8th timing, so I had to add a inverter (7404) to the design.  
+
+The key to this design is getting very exact signals out of our circuit.  So a Horizontal sync should last 96ticks at 25.175MHz or 3.813 usec.  So to test that I could get close I tested in two ways.  
+
+The first way was to put a 25.175MHz oscillator in the circuit and set the 12th character in the ROM to 0, causing the low speed counter to reset at the end of the 12th count.
+
