@@ -1,0 +1,5 @@
+In Ben Eaters design he uses raw logic to generate the video signal, this uses lots of small chips with lots of interactions between chips.  
+
+Looking at George Foot "World's Simplest TTL VGA circuit?" he takes a different approach, dividing the required 25.175 MHz by 16.  This lets the large amount of logic in Ben Eaters design be replaced by "microcode" stored in a ROM chip.  One key to his design is slowing down the clock enough that a ROM chip can keep up.  The other key is that the timing of the Horizontal signals of the original VGA standard are all divisible by 16 with no remainder.  So now the circuit only needs to operate at ~1.6MHz or 625ns (25.175/16). 
+
+To test this idea, I created two version of a "microcode" driven timing circuit.  While George divided by 16 I am going to divide by 8.  This will still reduce the speed of most of the circuit while hopefully letting me do some tricks later to use higher resolutions.
