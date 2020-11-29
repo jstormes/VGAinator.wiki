@@ -14,3 +14,5 @@ The first way was to put a 25.175MHz oscillator in the circuit and set the 12th 
 
 ![ROM Programming](https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/ROM_test1.png?raw=true)
 
+![Timing](https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/ROM_test1_timing.png?raw=true)
+
