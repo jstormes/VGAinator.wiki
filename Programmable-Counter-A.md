@@ -6,6 +6,8 @@ Next, I latched the output of the ROM into a 74374 Octal Flip Flop (8bit registe
 
 ![Breadboard of Timing with ROM, original counters](https://github.com/jstormes/VGAinator/blob/main/Pictures/Counters/ROM_test1_breadboard.jpg?raw=true)
 
+![Programmable Counter A Schematic](https://raw.githubusercontent.com/jstormes/VGAinator/38c041318c8409628ccf26412a4fa6db6b4491ca/KiCad/FastCounter/ProgrammableCounterA/ProgrammableCounterA.svg)
+
 George's design used the carry out of the high speed counter rather than the 1/8th clock.  While this technique would work for 1/16th timing, it would not work for 1/8th timing, so I had to add a inverter (7404) to the design.  
 
 The key to this design is getting very exact signals out of our circuit.  So a Horizontal sync should last 96ticks at 25.175MHz or 3.813 usec.  So to test that I could get this timing I tested in two ways.  
