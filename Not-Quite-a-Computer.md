@@ -2,7 +2,7 @@ What we have build is a NQC (Not Quite a Computer).
 
 We have a counter that will divide a clocked signal by eight, and at a given multiple of 8 count reset with precise timing.  
 
-The counter gives us a sequence, and the "loop bit" gives us iteration.  These are two of three things needed to build a computer, with the third being selection.  So we have a NQC :).  
+The counter gives us a sequence, and the "loop bit" gives us iteration.  These are two of three things needed to build a computer, with the missing third being selection.  So we have a NQC :).  
 
 Now for the theory of where I am going.  
 
