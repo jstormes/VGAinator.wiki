@@ -4,3 +4,4 @@
 [Slowing down the Count](https://github.com/jstormes/VGAinator/wiki/Slowing-down-the-Count)  
 [Programmable Counter A](https://github.com/jstormes/VGAinator/wiki/Programmable-Counter-A)  
 [Programmable Counter B](https://github.com/jstormes/VGAinator/wiki/Programmable-Counter-B)  
+[Not Quite a Computer (NQC)](https://github.com/jstormes/VGAinator/wiki/Not-Quite-a-Computer)  
