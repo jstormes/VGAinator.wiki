@@ -2,4 +2,5 @@
 [A Fast Counter](https://github.com/jstormes/VGAinator/wiki/The-Fast-Counter)  
 [Testing the Counter](https://github.com/jstormes/VGAinator/wiki/Testing-the-Counter)  
 [Slowing down the Count](https://github.com/jstormes/VGAinator/wiki/Slowing-down-the-Count)  
-[Programmable Counter A](https://github.com/jstormes/VGAinator/wiki/Programmable-Counter-A)
+[Programmable Counter A](https://github.com/jstormes/VGAinator/wiki/Programmable-Counter-A)  
+[Programmable Counter B](https://github.com/jstormes/VGAinator/wiki/Programmable-Counter-B)  
