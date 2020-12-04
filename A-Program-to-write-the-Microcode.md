@@ -7,7 +7,7 @@ Using the prom programmer I wrote that code into the PROM controlling the counte
 Redirecting the output to a file:
 
 ```bash
-.\640x480at60_25.175MHz > 640x480at60_25.175MHz.bin
+./640x480at60_25.175MHz > 640x480at60_25.175MHz.bin
 ```
 
 ```c
