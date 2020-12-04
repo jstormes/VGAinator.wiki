@@ -12,3 +12,5 @@ Next I attached a 725 Ohm resistor to the Visible area pin and connected that to
 ![Testing circuit connected to VGA ](https://github.com/jstormes/VGAinator/blob/main/Pictures/Tests/VGA%20Test1.jpg?raw=true)
 
 ![First VGA monitor Sync](https://github.com/jstormes/VGAinator/blob/main/Pictures/Tests/VGA_test2_got_sync.jpg?raw=true)
+
+![VGA Testing schematic 1](https://raw.githubusercontent.com/jstormes/VGAinator/40fd7f4fc1710c2cef666d959d665dfa468d9d7d/KiCad/VGA_Testing1/ProgrammbleCounterB2/VGA_Testing1.svg)
