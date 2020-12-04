@@ -5,3 +5,4 @@
 [Programmable Counter A](https://github.com/jstormes/VGAinator/wiki/Programmable-Counter-A)  
 [Programmable Counter B](https://github.com/jstormes/VGAinator/wiki/Programmable-Counter-B)  
 [Not Quite a Computer (NQC)](https://github.com/jstormes/VGAinator/wiki/Not-Quite-a-Computer)  
+[A Program to write the Microcode](https://github.com/jstormes/VGAinator/wiki/A-Program-to-write-the-Microcode)  
