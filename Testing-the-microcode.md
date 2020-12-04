@@ -1,4 +1,4 @@
-Next it was time to test the microcode.  With the 25.175MHz oscillator in place and the 604x480at60_25.175.bin code loaded into the PROM.  I measured the timings.  
+It was time to test the microcode.  With the 25.175MHz oscillator in place and the 604x480at60_25.175.bin code loaded into the PROM.  I measured the timings.  
 
 | Part          | Expected             | Actual      |
 | ------------- | -------------------- | ----------- |
@@ -6,3 +6,6 @@ Next it was time to test the microcode.  With the 25.175MHz oscillator in place 
 | H Sync pulse  | 3.8133068520357 µs   | 3.833 µs    |
 | V Sync pulse  | 0.063555114200596 ms | 0.063583 ms |
 | Full Frame    | 60 Hz                | 59.922 Hz   |
+
+Next I attached a 725 Ohm resistor to the Visible area ping and connected that to the blue VGA signal pin (pin 2), and grounded the other colors.  I attached v-sync and h-sync to the appropriate pins (v-sync is pin 14 h-sync is 13), then grounded all the other appropriate VGA pins.
+
