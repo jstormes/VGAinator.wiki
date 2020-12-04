@@ -2,6 +2,8 @@ We could with a HEX editing tool create the microcode program to run on our coun
 
 Instead I wrote a very quick and dirty C program to spit out binary microcode for our timing.  I wrote a function for each type of line we needed.  Then in the main I called those function for the number times we needed that line.  The final line, called only once reset the counter to start the "program" all over again.
 
+Using the prom programmer I wrote that code into the PROM controlling the counters.
+
 ```
 #include <stdio.h>
 
