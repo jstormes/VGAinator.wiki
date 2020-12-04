@@ -1,4 +1,4 @@
-It was time to test the microcode.  With the 25.175MHz oscillator in place and the 604x480at60_25.175MHz.bin code loaded into the PROM.  I measured the timings.  
+It was time to test the microcode.  With the 25.175MHz oscillator in place and the 640x480at60_25.175MHz.bin code loaded into the PROM.  I measured the timings.  
 
 | Part          | Expected             | Actual      |
 | ------------- | -------------------- | ----------- |
