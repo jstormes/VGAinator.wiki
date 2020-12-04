@@ -7,7 +7,7 @@ It was time to test the microcode.  With the 25.175MHz oscillator in place and t
 | V Sync pulse  | 0.063555114200596 ms | 0.063583 ms |
 | Full Frame    | 60 Hz                | 59.922 Hz   |
 
-Next I attached a 725 Ohm resistor to the Visible area ping and connected that to the blue VGA signal pin (pin 2), and grounded the other colors.  I attached v-sync and h-sync to the appropriate pins (v-sync is pin 14 h-sync is 13), then grounded all the other appropriate VGA pins.
+Next I attached a 725 Ohm resistor to the Visible area pin and connected that to the blue VGA signal pin (pin 2), and grounded the other colors.  I attached v-sync and h-sync to the appropriate pins (v-sync is pin 14 h-sync is 13), then grounded all the other appropriate VGA pins.
 
 ![Testing circuit connected to VGA ](https://github.com/jstormes/VGAinator/blob/main/Pictures/Tests/VGA%20Test1.jpg?raw=true)
 
