@@ -4,6 +4,10 @@ Instead I wrote a very quick and dirty C program to spit out binary microcode fo
 
 Using the prom programmer I wrote that code into the PROM controlling the counters.
 
+`
+.\640x480at60_25.175MHz > 640x480at60_25.175MHz.bin
+`
+
 ```
 #include <stdio.h>
 
