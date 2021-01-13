@@ -1,4 +1,4 @@
-Following George Foot's design I was able to simplify the design of the programmable counter even further.
+Following ![George Foot's](https://www.hackster.io/news/george-foot-s-vga-video-card-fits-on-one-breadboard-nearly-and-could-be-the-world-s-simplest-9763b6341c5c) design I was able to simplify the design of the programmable counter even further.
 
 Hopefully this counter will work for my future VGA designs.
 
