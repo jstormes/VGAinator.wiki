@@ -7,3 +7,4 @@
 [Not Quite a Computer (NQC)](https://github.com/jstormes/VGAinator/wiki/Not-Quite-a-Computer)  
 [A Program to write the Microcode](https://github.com/jstormes/VGAinator/wiki/A-Program-to-write-the-Microcode)  
 [Testing the microcode](https://github.com/jstormes/VGAinator/wiki/Testing-the-microcode)  
+[VGA Test #2](https://github.com/jstormes/VGAinator/wiki/VGA-Testing-%232)  
