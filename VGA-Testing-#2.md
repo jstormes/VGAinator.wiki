@@ -2,6 +2,10 @@ I the more I worked with my existing designs, the more I realized that for stock
 
 Rather than generate all the VGA signals from George's design.  I want to use it as the core of a timing system for VGA.
 
+```bash
+./Testing2_640x480at60_25.175MHz > Testing2_640x480at60_25.175MHz.bin
+```
+
 | Part          | Expected             | Measured    |
 | ------------- | -------------------- | ----------- |
 | Visible area  | 25.422045680238 µs   | 25.417 µs   |
