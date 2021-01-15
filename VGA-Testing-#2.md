@@ -2,4 +2,4 @@ I the more I worked with my existing designs, the more I realized that for stock
 
 Rather than generate all the VGA signals from George's design.  I want to use it as the core of a timing system for VGA.
 
-![George Foot's VGA circuit design.](https://raw.githubusercontent.com/jstormes/VGAinator/5167b8330771f96010f648db90be0c3fe8f3f947/KiCad/VGA_Testing2/VGA_Testing2.svg)
+![George Foot's VGA circuit design.](https://raw.githubusercontent.com/jstormes/VGAinator/e2448dac4c339acf45233f8ddaacee646da6d60b/KiCad/VGA_Testing2/VGA_Testing2TimingOnly.svg)
