@@ -2,6 +2,8 @@ So this time I wanted to slice the screen horizontally.  This was a bit more dif
 
 After that it was just a matter of moving the signals to used the new counter pins from the timing circuit.  I also used the vertical sync as the clock for the 166 and had to add an or gate to keep the color signal from being in the wrong place in the timing.  This caused the first 8 lines to not have clock thus no line at the top.  But this is more of a proof of concept for the next steps, so rather than fix it,  I just let it be.
 
+Next, we will Slice and Dice to create a glyph...
+
 ![8 Bit VGA Dice Circuit](https://raw.githubusercontent.com/jstormes/VGAinator/c17a5d581c817906e571fb194028bfd14e51ca87/KiCad/VGA_Testing2/VGA_Testing2_8BitDice.svg)
 
 ![8 Bit Dice Breadboard Circuit](https://github.com/jstormes/VGAinator/blob/main/Pictures/Testing2/Testing2_8BitDice.jpg?raw=true)
