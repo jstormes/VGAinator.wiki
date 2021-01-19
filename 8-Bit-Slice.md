@@ -6,7 +6,7 @@ I started by taking the previous VGA timing circuit and attaching a 74ACT138 3-l
 
 That something else is 74HCT166 8-Bit Parallel-In/Serial-Out Shift Register.  I also attached the clock signal to the 166.  This will load 8-bits (1 byte) every 8 clocks.  Then it will shift through those bit once every full clock cycle.  I attached the red and green VGA signals though resistors to the serial out of the sift register.  For the inputs to the shift register I used 8 single pole double throw (SPDT) switches to be my "byte" of data. 
 
-Basically, every 8 clock, the values of the switches will be sent to the CGA monitor as the red and green signal.  To keep from sending color signal during the blanking I attached the reset of the 166 to the video enable line from our VGA Timing circuit. 
+Basically, every 8 clock, the values of the switches will be sent to the VGA monitor as the red and green signal.  To keep from sending color signal during the blanking I attached the reset of the 166 to the video enable line from our VGA Timing circuit. 
 
 I did not need to change any microcode.
 
