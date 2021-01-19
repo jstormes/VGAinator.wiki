@@ -8,3 +8,5 @@
 [A Program to write the Microcode](https://github.com/jstormes/VGAinator/wiki/A-Program-to-write-the-Microcode)  
 [Testing the microcode](https://github.com/jstormes/VGAinator/wiki/Testing-the-microcode)  
 [VGA Test #2](https://github.com/jstormes/VGAinator/wiki/VGA-Testing-%232)  
+[8 Bit VGA Slice](https://github.com/jstormes/VGAinator/wiki/8-Bit-Slice)  
+
