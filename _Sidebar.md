@@ -11,4 +11,5 @@
 [8 Bit VGA Slice](https://github.com/jstormes/VGAinator/wiki/8-Bit-Slice)  
 [8 Bit VGA Dice](https://github.com/jstormes/VGAinator/wiki/8-Bit-Dice)  
 [Glyphs AKA Character ROM](https://github.com/jstormes/VGAinator/wiki/Glyphs-AKA-Character-ROM)  
+[More Success Than Expected](https://github.com/jstormes/VGAinator/wiki/More-Success-Than-Expected)  
 
