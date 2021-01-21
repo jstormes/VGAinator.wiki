@@ -8,6 +8,8 @@ I knew the timing should be fine as the original timing circuit was still in use
 
 To help mitigate the stray signals, I wrapped the clock wire in a grounding wire to help isolate the clock.  It worked and I got a clean screen with my ASCII glyph repeated across the screen.
 
+I will post the working schematic later. 
+
 My "Fix":
 
 ![Fix 1](https://github.com/jstormes/VGAinator/blob/main/Pictures/SliceAndDice/FixForSignalSmear1.jpg?raw=true)   
