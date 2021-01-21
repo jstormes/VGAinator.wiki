@@ -1,6 +1,6 @@
 So to Slice and Dice the video signal, I needed something to slice and dice the signal with.  So I created a quick and dirty ASCII character ROM program.
 
-This program stores the "characters" in a C include file then create the ROM image from the array in the include file.
+This program stores the "characters" in a C include file then creates the ROM image from the array in the include file.
 
 The include file looks like:
 
