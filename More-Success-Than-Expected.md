@@ -8,6 +8,10 @@ I knew the timing should be fine as the original timing circuit was still in use
 
 To help mitigate the stray signals, I wrapped the clock wire in a grounding wire to help isolate the clock.  It worked and I got a clean screen with my ASCII glyph repeated across the screen.
 
+Setting the switches to the ASCII value give that ASCII character:  
+
+[ASCII](https://www.ascii-code.com/)
+
 I will post the working schematic later. 
 
 My "Fix":
