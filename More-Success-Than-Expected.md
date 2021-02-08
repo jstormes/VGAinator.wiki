@@ -12,7 +12,9 @@ Setting the switches to the ASCII value give that ASCII character:
 
 [ASCII](https://www.ascii-code.com/)
 
-I will post the working schematic later. 
+I will post the working schematic later. EDIT: Schematics are up.
+
+![Working "ASCII glyph" generator](https://github.com/jstormes/VGAinator/blob/main/KiCad/DliceAndDice/VGA_Testing2_8BitSliceAndDice.svg) 
 
 My "Fix":
 
